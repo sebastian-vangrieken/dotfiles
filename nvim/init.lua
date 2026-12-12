@@ -13,6 +13,9 @@ vim.opt.linebreak = true
 vim.opt.number = true
 vim.opt.relativenumber = true
 vim.opt.shiftwidth = 4
+vim.opt.showtabline = 2
+vim.opt.splitright = true
+vim.opt.termguicolors = true
 vim.opt.textwidth = 60
 vim.opt.wrap = true
 
